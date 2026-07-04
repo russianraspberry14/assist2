@@ -7,9 +7,9 @@ Being a resident assistant for your peers is not an easy job. Although you are e
 
 ## Demo
 
-> ![App Screenshot](..\frontend\images\home.png)
-> ![App Screenshot](..\frontend\images\correct.png)
-> ![App Screenshot](..\frontend\images\accountability.png)
+> ![App Screenshot](\frontend\images\home.png)
+> ![App Screenshot](\frontend\images\correct.png)
+> ![App Screenshot](\frontend\images\accountability.png)
 
 Live: [resassist-gray.vercel.app](https://resassist-gray.vercel.app)
 
@@ -112,13 +112,4 @@ The ingestion pipeline lives in `rarag.py` and was run as a Google Colab noteboo
 3. Embed each chunk with `bge-small-en-v1.5`
 4. Store chunks + embeddings in MongoDB Atlas, with metadata: `heading`, `pages`, `chunk_id`
 5. Create a Vector Search index in the Atlas UI on the `embedding` field
-
----
-
-## What I Learned
-
-**On retrieval:** The hardest part wasn't generation — it was retrieval. A language model can only answer as well as the chunks it receives. Early versions failed when users paraphrased questions because BM25 requires exact keyword overlap and cosine similarity alone isn't enough for short, colloquial queries. The combination of query expansion, hybrid retrieval, and cross-encoder re-ranking addressed this systematically rather than by tuning individual hyperparameters.
-
-**On hallucination control:** Constraining the model to only answer from the provided context required both a strict system prompt and accepting that sometimes the right answer is "I don't know — contact your Hall Director." For a tool RAs might use during a live duty situation, a confident wrong answer is worse than an honest non-answer.
-
 
