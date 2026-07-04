@@ -1,15 +1,16 @@
-# Assist^2
+# Assist²
 
 An AI-powered chatbot for Resident Assistants at the University of Maryland, grounded exclusively in the official RA Duty Manual. Built with a multi-stage RAG pipeline, hybrid retrieval, and a Next.js frontend deployed on Vercel.
 
-Being a resident assistant for your peers is not an easy job. Although you are equipped with the skills and training for the job, your brain ends up choking in very serious situations due to a lack of experience. If you are on duty at a college campus, you are guaranteed to run into cases of alcohol poisoning, assaults amongst kids and substance abuse on Friday nights. I had a choking scare while running into a case of alcohol poisoning and forgot the procedure I had to follow. There wasn't enough time to go through the manual so I had to improvise. At that moment, I felt like I needed a resource that was quick and accurate because sometimes, assistants need assistance too!
+Being a resident assistant for your peers is not an easy job. Although you are equipped with the skills and training for the job, your brain ends up choking in very serious situations due to a lack of experience. If you are on duty at a college campus, you are guaranteed to run into cases of alcohol poisoning, assaults amongst kids, and substance abuse on Friday nights. I had a choking scare while running into a case of alcohol poisoning and forgot the procedure I had to follow. There wasn't enough time to go through the manual so I had to improvise. At that moment, I felt like I needed a resource that was quick and accurate — because sometimes, assistants need assistance too.
+
 ---
 
 ## Demo
 
-> ![App Screenshot](\frontend\images\home.png)
-> ![App Screenshot](\frontend\images\correct.png)
-> ![App Screenshot](\frontend\images\accountability.png)
+![Home screen](frontend/images/home.png)
+![Correct answer example](frontend/images/correct.png)
+![Accountability example](frontend/images/accountability.png)
 
 Live: [resassist-gray.vercel.app](https://resassist-gray.vercel.app)
 
